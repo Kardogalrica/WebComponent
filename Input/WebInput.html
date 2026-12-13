@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+	<link href="WebInput_Style.css" type="text/css" rel="stylesheet">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp" crossorigin="anonymous">
+	<script defer type="text/javascript" src="WebInput_JQ.js"></script>
+	<script src="https://code.jquery.com/jquery-3.1.1.min.js" integrity="sha256-hVVnYaiADRTO2PzUGmuLJr8BLUSjGIZsDYGmIJLv2b8=" crossorigin="anonymous"></script>
+	<script src="https://kit.fontawesome.com/81d73e8e4d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+	<form id="form_1">
+	
+		<h2>Registo Utilizador</h2>
+		
+		<div>
+			<label>Nome Utilizador*</label>
+			<rg-input id="input_name" data-form="form_1" data-valor="" data-type="text" data-placeholder="Insira o Nome do Utilizador" data-idmessage="menssageError_1" automaticValidation required></rg-input>
+			<div id ="menssageError_1" class="menssague">mensaguem de erro</div>
+		</div>
+		
+		<div>
+			<label>Numero Utilizador*</label>
+			<rg-input id="input_numero" data-form="form_1" data-type="number" data-enable="True" data-maxlength=4 data-placeholder="Insira o Numero Utilizador" data-idmessage="menssageError_2" required></rg-input>
+			<div id ="menssageError_2" class="menssague">mensaguem de erro</div>
+		</div>
+		
+		<div>
+			<label>Email do Utilizador*</label>
+			<rg-input id="input_email" data-form="form_1" data-type="email" data-enable="True" data-placeholder="Insira o Email do Utilizador" data-idmessage="menssageError_3" required></rg-input>
+			<div id ="menssageError_3" class="menssague">mensaguem de erro</div>
+		</div>
+		
+		<div>
+			<label>Salario do Utilizador*</label>
+			<rg-input id="input_salario" data-form="form_1" data-valor="1.01" data-type="currency" data-placeholder="Insira o salario do Utilizador*" data-idmessage="menssageError_4" required></rg-input>
+			<div id ="menssageError_4" class="menssague">mensaguem de erro</div>
+		</div>
+		
+		<div class="action">
+			<button id="btn-validar"  type="button" class="btn-validar" data-submite>Submeter</button>
+			<button id="btn-cancelar" type="button" class="btn-cancelar">Cancelar</button>
+		</div>
+	
+	</form>
+	
+</body>
+
+
+</html>

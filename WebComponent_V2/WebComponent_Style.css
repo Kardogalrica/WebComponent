@@ -1,0 +1,13 @@
+star-rater div.star-rater {
+	background-color:#f00;
+	}
+
+.menssague {
+	display:none;
+	margin-top:5px;
+}
+
+.menssague.not-valid {
+	display:block;
+	color:red;
+}

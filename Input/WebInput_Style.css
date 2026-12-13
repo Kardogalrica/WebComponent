@@ -1,0 +1,234 @@
+form {
+	padding:30px;
+	margin:10px;
+	border: 1px solid #A7A9AC;
+	border-radius:4px;
+}
+
+form h2 {
+	margin-bottom:20px;
+	color:#0091DA;
+}
+
+form label {
+	color:#A7A9AC;
+}
+
+form rg-input {
+	width:50%;
+	display:block;
+}
+
+form div {
+	margin-top:20px;
+}
+
+.action {
+	display:flex;
+	flex-direction:row;
+	gap:20px;
+	justify-content:flex-end;
+}
+	
+.btn-validar,
+.btn-validar:not(:hover),
+.btn-validar:not(:focus) {
+	color: #43B02A;
+    height: 36px;
+    min-width: 120px;
+    font-size: 12px;
+    padding: 0 16px;
+	border-radius:10px;
+	background-color:white;
+	border: 1px solid #43B02A;
+}
+
+.btn-validar:hover,
+.btn-validar:focus {
+	background-color:#43B02A;
+	color:white;
+}
+
+.btn-cancelar,
+.btn-cancelar:not(:hover),
+.btn-cancelar:not(:focus) {
+	color: #EAAA00;
+    height: 36px;
+    min-width: 120px;
+    font-size: 12px;
+    padding: 0 16px;
+	border-radius:10px;
+	background-color:white;
+	border: 1px solid #EAAA00;
+}
+
+.btn-cancelar:hover,
+.btn-cancelar:focus {
+	background-color:#EAAA00;
+	color:white;
+}
+
+
+
+/* Feedback Message */
+.feedback-message {
+    position: fixed;
+    z-index: 10000;
+    top: 0;
+    left: 0;
+    right: 0;
+    font-weight: 600;
+    word-wrap: break-word;
+    white-space: initial;
+    box-shadow: none;
+    padding: 10px;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    color: #fff;
+    -webkit-animation-duration: 250ms;
+    animation-duration: 250ms;
+    -webkit-animation-name: feedbackMessageSlideDown;
+    animation-name: feedbackMessageSlideDown;
+    -webkit-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+	margin-left:25%;
+	margin-right:25%;
+	border-radius:8px;
+}
+
+/* Feedback Message Colors */
+div.feedback-message-error {
+    background-color: #c43838;
+}
+
+div.feedback-message-info {
+    background-color: #3aa5fb;
+}
+
+div.feedback-message-success {
+    background-color: #88c057;
+}
+
+div.feedback-message-warning {
+    background-color: #fbb515;
+}
+
+.feedback-message-text {
+    padding-left: 20px;
+}
+
+.feedback-message-error i,
+.feedback-message-success i,
+.feedback-message-warning i,
+.feedback-message-info i {
+    /* use !important to prevent issues with browser extensions that change fonts */
+    font-family: 'FeedbackMessage' !important;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    /* Better Font Rendering =========== */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    position: absolute;
+}
+
+/* Feedback Message Icons */
+.feedback-message-error i:before {
+    content: "\f057";
+}
+.feedback-message-success i:before {
+    content: "\f058";
+}
+.feedback-message-info i:before {
+    content: "\f05a";
+}
+.feedback-message-warning i:before {
+    content: "\f071";
+}
+
+/* Animation for Feedback Enter and Leave */
+.feedback-message.feedback-message-autoclose {
+    -webkit-animation-duration: 5000ms;
+    animation-duration: 5000ms;
+    -webkit-animation-name: feedbackMessageSlideDownThenUp;
+    animation-name: feedbackMessageSlideDownThenUp;
+}
+
+/* translateZ(0) fixes rendering problems (sometimes the message won't disapear) in android 4.4 devices */
+@-webkit-keyframes feedbackMessageSlideDownThenUp {
+    0% {
+        -webkit-transform: translateY(-100%) translateZ(0);
+    }
+    5% {
+        -webkit-transform: translateY(0) translateZ(0);
+    }
+    95% {
+        -webkit-transform: translateY(0) translateZ(0);
+    }
+    100% {
+        -webkit-transform: translateY(-100%) translateZ(0);
+    }
+}
+
+@keyframes feedbackMessageSlideDownThenUp {
+    0% {
+        transform: translateY(-100%) translateZ(0);
+    }
+    5% {
+        transform: translateY(0) translateZ(0);
+    }
+    95% {
+        transform: translateY(0) translateZ(0);
+    }
+    100% {
+        transform: translateY(-100%) translateZ(0);
+    }
+}
+
+/* Animation for Feedback Enter */
+@-webkit-keyframes feedbackMessageSlideDown {
+    0% {
+        -webkit-transform: translateY(-100%) translateZ(0);
+    }
+    100% {
+        -webkit-transform: translateY(0) translateZ(0);
+    }
+}
+
+@keyframes feedbackMessageSlideDown {
+    0% {
+        transform: translateY(-100%) translateZ(0);
+    }
+    100% {
+        transform: translateY(0) translateZ(0);
+    }
+}
+
+/* Right-to-left */
+.is-rtl {
+    direction: rtl;
+}
+
+.is-rtl .feedback-message-text {
+    padding-right: 20px;
+    padding-left: 0;
+}
+
+.menssague {
+	display:none;
+	margin-top:5px;
+}
+
+.menssague.not-valid {
+	display:block;
+	color:red;
+}
+
+/*
+<div class="feedback-message feedback-message-success">
+	<i></i>
+	<div class="feedback-message-text">Isto é apenas um teste</div>
+</div>
+/*
